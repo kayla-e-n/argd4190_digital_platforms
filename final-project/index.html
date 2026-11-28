@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tech artist</title>
+    <!-- <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5.sound@0.4.1/dist/p5.sound.min.js"></script> -->
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div id="box" style="position: relative; height: 800px"></div>
+
+<script type="module">
+  import { createFallingObjects } from './sketch.js';
+
+  const box = await createFallingObjects(document.querySelector('#box'));
+  box.start();
+</script>
+
+<script src="sketch.js"></script>
+</body>
+</html>
